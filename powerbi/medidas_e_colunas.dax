@@ -1,0 +1,9 @@
+// Extraído automaticamente do(s) arquivo(s) .pbix deste repositório.
+// Fórmulas DAX (medidas, colunas e tabelas calculadas).
+
+// ################ Arquivo: Dados Marketing.pbix ################
+
+// ===== Medidas =====
+// Tabela: DadosMarketing
+TotalGasto =
+SUMX(DadosMarketing, DadosMarketing[Gasto com Alimentos] + DadosMarketing[Gasto com Brinquedos] + DadosMarketing[Gasto com Eletronicos] + DadosMarketing[Gasto com Moveis] + DadosMarketing[Gasto com Utilidades] + DadosMarketing[Gasto com Vestuario])
